@@ -1,3 +1,4 @@
+<img width="1920" height="1080" alt="google-photos" src="https://github.com/user-attachments/assets/4802ca77-e9fd-4812-876a-93c2ab489794" />
 # DJANGO PROJECT BLUEPRINT
 
 ## Backend
