@@ -1,3 +1,5 @@
+<img width="1920" height="1080" alt="Screenshot 2026-11-28 181458" src="https://github.com/user-attachments/assets/b426fc41-dada-4b1f-a0ac-d0affb60dbc3" />
+<img width="1920" height="1080" alt="Screenshot 2026-11-28 181333" src="https://github.com/user-attachments/assets/8cfeb58c-ccd0-4343-b6e0-5d5eca0ac3dc" />
 <img width="1920" height="1080" alt="google-photos" src="https://github.com/user-attachments/assets/4802ca77-e9fd-4812-876a-93c2ab489794" />
 # DJANGO PROJECT BLUEPRINT
 
